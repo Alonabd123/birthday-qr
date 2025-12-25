@@ -26,11 +26,11 @@
   </div>
 
   <script>
-    const correct =["Alona", "alona", "אלונה"];
+    const correct=["Alona", "alona", "אלונה"];
 
-    const entryCode= "1925*";
+    const entryCode="1925*";
 
-    const whereText= "לפנות ימינה, לרדת 3 מדרגות, דירה 14";
+    const whereText="לפנות ימינה, לרדת 3 מדרגות, דירה 14";
 
     function normalize(s){
       return (s || "").trim().toLowerCase();
@@ -40,9 +40,9 @@
       const a=normalize(document.getElementById("ans").value);
       const ok=correct.map(normalize).includes(a);
 
-      const msg = document.getElementById("msg");
+      const msg=document.getElementById("msg");
       if(ok){
-        msg.className = "box ok";
+        msg.className= "box ok";
         msg.innerHTML = `
           נכון!<br>
           קוד הכניסה הוא:
@@ -50,8 +50,8 @@
           <div class="where">${whereText}</div>
         `;
       } else {
-        msg.className = "box bad";
-        msg.textContent = "לא בדיוק, נסו שוב.";
+        msg.className= "box bad";
+        msg.textContent= "לא בדיוק, נסו שוב.";
       }
     }
   </script>
